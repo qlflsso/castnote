@@ -102,3 +102,6 @@ footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 4
 .link { color: var(--accent); }
 .warn-inline { display: block; margin-top: 4px; color: #ffb86b; font-size: 14px; }
 .card ol li, .card ul li { margin-bottom: 8px; }
+
+.badge { display: inline-block; margin: -4px 0 10px; padding: 3px 10px; border-radius: 999px; background: #ffb86b22; color: #ffb86b; border: 1px solid #ffb86b66; font-size: 12px; font-weight: 700; letter-spacing: 1px; }
+.notice { padding: 10px 14px; border-left: 3px solid #ffb86b; background: #ffb86b14; border-radius: 6px; color: var(--text) !important; }
