@@ -98,3 +98,7 @@ footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 4
 .warn { color: #ffb86b; font-weight: 600; }
 .note { color: var(--muted); font-size: 14px; }
 .note a { color: var(--accent); }
+
+.link { color: var(--accent); }
+.warn-inline { display: block; margin-top: 4px; color: #ffb86b; font-size: 14px; }
+.card ol li, .card ul li { margin-bottom: 8px; }
